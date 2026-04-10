@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* IT STYLE BACKGROUND (ANIMATED GRADIENT) */
+body {
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1c1c1c);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+/* ANIMATION */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    color: #00eaff;
+}
+
+/* NAV */
+nav {
+    text-align: center;
+    padding: 15px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #00eaff;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* SECTION */
+section {
+    padding: 80px 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+/* IMAGE FIX */
+.profile-img {
+    width: 280px;
+    border-radius: 15px;
+    border: 2px solid #00eaff;
+}
+
+/* TEXT */
+.content {
+    max-width: 500px;
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #00eaff;
+}
+
+p, li {
+    line-height: 1.6;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background: #00eaff;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #00bcd4;
+}
+
+/* CARD EFFECT */
+.container {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+/* LINKS */
+a {
+    color: #00eaff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.6);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Personal Website</h1>
+    <p>IT Student | Future Web Developer</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">Hobbies</a>
+    <a href="#favorites">Favorites</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <div class="container">
+        <img src="Media (3).jpg" class="profile-img" alt="profile">
+        <div class="content">
+            <h1>Hello!</h1>
+            <p>
+                I am Jericho Vince Garcia, an IT student who enjoys building modern and functional websites.
+                I am improving my skills in HTML and CSS to become a professional developer.
+            </p>
+
+            <a href="#about" class="btn">Know Me More</a>
+        </div>
+    </div>
+</section>
+
+<!-- HOBBIES -->
+<section id="about">
+    <div class="container">
+        <img src="Screenshot 2026-04-10 090121.png" class="profile-img" alt="profile">
+        <div class="content">
+            <h1>My Hobbies</h1>
+
+            <ul>
+                <li>Coding and Web Development</li>
+                <li>Playing Basketball</li>
+                <li>Playing Online Games</li>
+                <li>Playing Guitar</li>
+            </ul>
+
+            <h2>Why I Love These</h2>
+            <ol>
+                <li>It helps me relax and reduce stress</li>
+                <li>It improves my skills and creativity</li>
+            </ol>
+
+            <a href="#favorites" class="btn">My Favorites</a>
+        </div>
+    </div>
+</section>
+
+<!-- FAVORITES -->
+<section id="favorites">
+    <div class="container">
+        <img src="Screenshot 2026-04-10 092723.png" class="profile-img" alt="profile">
+
+        <div class="content">
+            <h1>My Favorite Websites</h1>
+
+            <ol>
+                <li><a href="https://www.netflix.com" target="_blank">Netflix</a> – Movies</li>
+                <li><a href="https://www.disneyplus.com" target="_blank">Disney+</a> – Movies</li>
+                <li><a href="https://www.imdb.com" target="_blank">IMDb</a> – Ratings</li>
+                <li><a href="https://github.com" target="_blank">GitHub</a> – Coding</li>
+                <li><a href="https://stackoverflow.com" target="_blank">Stack Overflow</a> – IT Help</li>
+                <li><a href="https://www.youtube.com" target="_blank">YouTube</a> – Tutorials</li>
+                <li><a href="https://www.tiktok.com" target="_blank">TikTok</a> – Entertainment</li>
+                <li><a href="https://www.instagram.com" target="_blank">Instagram</a> – Inspiration</li>
+            </ol>
+
+            <a href="#home" class="btn">Back to Top</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Jericho Vince Garcia | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
